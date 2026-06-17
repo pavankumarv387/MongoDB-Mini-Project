@@ -1,0 +1,14 @@
+_id,movie_id,title,director,genre[0],genre[1],genre[2],rating,boxOffice,releaseYear,reviews[0],reviews[1],reviews[2],reviews[3]
+6a0dcc878ee2ac040375736c,M102,Kalki 2898 AD,Nag Ashwin,Sci-Fi,Action,,8.9,1000000000,2024,Future Indian cinema,Great VFX,Unique concept,Excellent performances
+6a0dcc878ee2ac040375736e,M104,Jawan,Atlee,Action,Drama,,8.2,1148000000,2023,Strong social message,Mass elevations,Excellent direction,Great music
+6a0dcc878ee2ac040375736f,M105,Brahmastra Part 1 Shiva,Ayan Mukerji,Fantasy,Adventure,,7,431000000,2022,Good VFX,Unique mythology concept,Average story,
+6a0dcc878ee2ac0403757370,M106,KGF Chapter 1,V Pavan Kumar,Action,Crime,,8.4,250000000,2018,Rocky Bhai introduction,Stylish action,Powerful dialogues,
+6a0dcc878ee2ac0403757371,M107,KGF Chapter 2,Prashanth Neel,Action,Crime,,8.6,1200000000,2022,Bigger than Chapter 1,Excellent climax,Mass entertainer,Yash performance outstanding
+6a0dcc878ee2ac0403757372,M108,Baahubali 2 The Conclusion,S. S. Rajamouli,Action,Drama,,8.8,1810000000,2017,Why Kattappa killed Baahubali answered,Epic climax,Visual masterpiece,Historical blockbuster
+6a0dcc878ee2ac0403757373,M109,RRR,S. S. Rajamouli,Action,Drama,,8.9,1387000000,2022,Naatu Naatu amazing,International recognition,Powerful performances,Best action sequences
+6a0dcc878ee2ac0403757374,M110,Pushpa 2 The Rule,Sukumar,Action,Drama,,8.5,900000000,2024,Pushpa Raj returns,Mass dialogues,Highly awaited sequel,Great action scenes
+6a0dcc878ee2ac0403757375,M111,Dhurandhar The Revenge,Aditya Dhar,Action,Thriller,,7.9,210000000,2026,Intense action,Interesting screenplay,Good sequel,
+6a0dceedc83ea581260fb548,M112,Vikram,Lokesh Kanagarajan,Action,Drama,,7.5,95000000,2022,Good action scenes,Action killing series,Mass entertainer,
+6a217833c40b37b08bdbb433,M112,The Warrior,N. Lingusamy,Action,Drama,,7.5,95000000,2022,Good action scenes,Energetic performance,Mass entertainer,Decent story
+6a217847c40b37b08bdbb435,M113,Superman,James Gunn,Action,Sci-Fi,,8.1,700000000,2025,Excellent visuals,Strong performances,Great superhero action,Entertaining movie
+6a2178e271b31e099ce651b8,M114,Animal,Sandeep Reddy Vanga,Action,Crime,Drama,8.3,917000000,2023,Powerful performance by Ranbir Kapoor,Intense action sequences,Engaging storyline,Excellent background score
